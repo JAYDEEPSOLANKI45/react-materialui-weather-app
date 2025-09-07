@@ -55,6 +55,17 @@ export default function SearchBox({ updateData }) {
         variant="outlined"
         size="large"
         id="search-btn"
+        color="inherit"
+        sx={{
+          backgroundColor: "#e3f2fd",
+          color: "#1976d2",
+          borderColor: "#1976d2",
+          "&:hover": {
+            backgroundColor: "#bbdefb",
+            borderColor: "#1976d2",
+            color: "#1976d2",
+          },
+        }}
         onClick={handleSearch}
       >
         Search

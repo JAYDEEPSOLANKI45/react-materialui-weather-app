@@ -4,8 +4,8 @@
   font-weight: 400;
 
   color-scheme: light dark;
-  color: rgba(255, 255, 255, 0.87);
-  background-color: #b8e078;
+  color: #222;
+  background: linear-gradient(135deg, #e0eafc 0%, #cfdef3 100%);
 
   font-synthesis: none;
   text-rendering: optimizeLegibility;
@@ -34,21 +34,43 @@ h1 {
 
 button {
   border-radius: 8px;
-  border: 1px solid transparent;
+  border: 1px solid #90caf9;
   padding: 0.6em 1.2em;
   font-size: 1em;
   font-weight: 500;
   font-family: inherit;
-  background-color: #1a1a1a;
+  background-color: #e3f2fd;
+  color: #1976d2;
   cursor: pointer;
-  transition: border-color 0.25s;
+  transition: border-color 0.25s, background 0.25s, color 0.25s;
 }
 button:hover {
-  border-color: #646cff;
+  border-color: #1976d2;
+  background-color: #bbdefb;
 }
 button:focus,
 button:focus-visible {
-  outline: 4px auto -webkit-focus-ring-color;
+  outline: 4px auto #90caf9;
+  /* Material UI TextField custom styles */
+  .MuiOutlinedInput-root {
+    background: #f5faff !important;
+    color: #1976d2 !important;
+    border-radius: 8px !important;
+    font-size: 1.1em;
+  }
+  .MuiInputLabel-root {
+    color: #1976d2 !important;
+    font-weight: 500;
+  }
+  .MuiOutlinedInput-notchedOutline {
+    border-color: #90caf9 !important;
+  }
+  .MuiOutlinedInput-root.Mui-focused .MuiOutlinedInput-notchedOutline {
+    border-color: #1976d2 !important;
+  }
+  .MuiOutlinedInput-root:hover .MuiOutlinedInput-notchedOutline {
+    border-color: #1976d2 !important;
+  }
 }
 
 @media (prefers-color-scheme: light) {
