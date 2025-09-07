@@ -4,11 +4,11 @@ import { useState } from "react";
 
 export default function SearchBox({ updateData }) {
   let [city, setCity] = useState("");
-  let GeoURL = `http://api.openweathermap.org/geo/1.0/direct?q=${city}&limit=5&appid=42cc95039b2b820349338a3375d92f1d`;
+  let GeoURL = `http://api.openweathermap.org/geo/1.0/direct?q=${city}&limit=5&appid=${import.meta.env.VITE_OPEN_METEO_API_KEY}`;
 
   let handleSearch = async () => {
     let response = await fetch(
-      `https://geocode.maps.co/search?q=${city}&api_key=68bd8e6fe54ca440559388tpz00a5a1`
+      `https://geocode.maps.co/search?q=${city}&api_key=${import.meta.env.VITE_GEOCODE_API_KEY}`
     );
     let jsonResponse = await response.json();
 
